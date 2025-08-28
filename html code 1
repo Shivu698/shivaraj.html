@@ -1,0 +1,44 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset=UTF-8>
+<meta name="view port" content="width=device-width,initial-scale=1.0">
+<title<my first web page </title>
+<style>
+#std{
+    color:red;
+}
+</style>
+</head>
+<body>
+<!--moving text-->
+</h><marquee>basic HTML tags </marquee></h1>
+<!--different heading tags-->
+<h1 id="std">shivaraja-4MW23CS145</h1>
+<h1>web technology lab-bcsl504</h1>
+<h2>web technology lab-bcsl504</h2>
+<h3>web technology lab-bcsl504</h3>
+<h4>web technology lab-bcsl504</h4>
+<h5>web technology lab-bcsl504</h5>
+<h6>web technology lab-bcsl504</h6>
+<!--paragraph-->
+<the tag defines a paragraph.Browsers automatically add a single blank line before and after each p element</p>
+<!--horizontal line-->
+<hr>
+<!--line break-->
+<p>the br tag inserts a single line break.the<br>tag  is useful for writing address or poems
+the<br>tag is an empty tag which means that it has no end tag.</p>
+<!--block quote-->
+<block quote>the blockquote tag specifies a section that is quoted from another source.Browsers usually indent blockquote elements</block quote>
+<!--performatted text-->
+<pr>this is performatted text.It preserves spaces and line breaks.<pre>
+<!--different logical style tags-->
+<p>this is<b>bold</b>text.</p>
+<p>this is<i>italic</i>text.</p>
+<p>this is<u>underlined</u>text.</p>
+<p>this is<sub>subscript</sub>text.</p>
+<p>this is<sup>supersrcipt</sup>text.</p>
+<p>this is<em>emphasized</em>text</p>
+<p>this is<strong>strong</strong>text.</p>
+</body>
+</html>
